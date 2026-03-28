@@ -1,3 +1,4 @@
 Welcome to the aws-certified-security-specialty wiki!
 
 * [STS ASSUME ROLE](https://github.com/Tom370460/aws-certified-security-specialty/wiki/STS-Assume-Role)
+* [PEM Key permission](url)
