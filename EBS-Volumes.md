@@ -8,6 +8,7 @@
 * > IOPS 3k, throughput 125 Mb/s. Size of volume and IOPS are linked. Reaches max IOPS at 5334 Gb
 ## io1/2 Block Express SSD: High performance SSD with low latency and for mission critical works
 For applications that need more than 16K IOPS such as database. This PIOP (Provisioned IOPS) can be attached to multiple instances
+Use case: Higher application availability in clustered Linux applications
 
 ### io1
 * > 4Gb-16Tb
