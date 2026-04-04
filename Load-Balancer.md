@@ -14,6 +14,7 @@ Best for: HTTP/HTTPS (Layer 7 – application layer)
 * Supports WebSockets, HTTP/2
 * Integrates with containers (ECS, Kubernetes)
 * Built-in authentication (e.g., Cognito)
+* Allows Cross zone load balancing
 
 ## Use cases:
 
@@ -35,6 +36,7 @@ Best for: TCP/UDP traffic (Layer 4 – transport layer)
 * Handles millions of requests per second
 * Supports static IP addresses
 * Preserves client source IP
+* Cross zone load balancing will be charged
 
 ## Use cases:
 
@@ -56,7 +58,7 @@ Best for: Network security appliances
 * Uses GENEVE protocol (port 6081)
 * Enables inline traffic inspection
 * Scales security appliances automatically
-
+* Cross zone load balancing will be charged
 ## Use cases:
 
 * Centralized security (firewalls, deep packet inspection)
